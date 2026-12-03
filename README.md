@@ -121,7 +121,6 @@ connecting.
 | Xero | [Xero AI toolkit](https://developer.xero.com/ai) ([official source repository](https://github.com/XeroAPI/xero-mcp-server)) (`npx -y @xeroapi/xero-mcp-server@latest`, stdio) | Contacts, accounts, invoices, credit notes, payments, quotes, bank transactions, reports, and tracking categories | Xero organization and developer API credentials; OAuth 2 custom connection or bearer token; a demo company is recommended for testing | `official` `accounting` `invoicing` |
 | ZeroAi MCP | [Official source repository](https://github.com/shaodianzuo-code/zeroai-mcp) (`npx -y github:shaodianzuo-code/zeroai-mcp`, stdio) | Search AI membership and CDK products, list categories, read product details and stock, and return a purchase link; it does not place orders or take payment. 质保订阅，不保封号. | None; no API key | `community` `shopping` `catalog` |
 
-
 ### Home and Lifestyle
 
 | Provider / server | Connection details | Capabilities | Auth | Tags |
