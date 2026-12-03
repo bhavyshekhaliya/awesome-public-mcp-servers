@@ -130,6 +130,7 @@ connecting.
 
 | Provider / server | Connection details | Capabilities | Auth | Tags |
 | --- | --- | --- | --- | --- |
+| All AI Data API | [Connection details](https://allai-api.allaihq.workers.dev/mcp) | Documents, PDFs, codes, data | API key | `official` `documents` `remote` |
 | Box | [MCP server guide](https://developer.box.com/guides/box-mcp) (`https://mcp.box.com`) | Files, folders, search, collaboration, Box AI queries, hubs, and document generation | Box OAuth; admin enablement may be required | `official` `documents` `enterprise` |
 | Dropbox | [Remote MCP setup](https://help.dropbox.com/integrations/connect-dropbox-mcp-server) (`https://mcp.dropbox.com/mcp`) | File and folder search, content extraction, file creation, sharing, revisions, restore, and transcription | Dropbox OAuth; custom clients need app credentials | `official` `files` `storage` |
 | Google Docs | [Google Workspace MCP server documentation](https://developers.google.com/workspace/guides/configure-mcp-servers?hl=en) (`https://docsmcp.googleapis.com/mcp/v1`, HTTP) | Read and update Google Docs content | Google Cloud project with Docs API and Docs MCP API enabled; OAuth 2.0; Developer Preview | `official` `documents` `office` |
