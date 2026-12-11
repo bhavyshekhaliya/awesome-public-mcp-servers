@@ -66,6 +66,7 @@ connecting.
 
 | Provider / server | Connection details | Capabilities | Auth | Tags |
 | --- | --- | --- | --- | --- |
+| Ekamula | [Official source repository](https://github.com/walkover-mcp/ekamula) (`https://mcp.ekamula.com/mcp`, Streamable HTTP) | Save and recall long-term memory for your AI: personal and organization notes, per-note access, forget on request | Ekamula account; OAuth | `official` `memory` `notes` |
 | Google Calendar | [Google Workspace MCP server documentation](https://developers.google.com/workspace/guides/configure-mcp-servers?hl=en) (`https://calendarmcp.googleapis.com/mcp/v1`, HTTP) | List calendars and events, create/update/delete events, respond to invitations, and suggest times | Google Cloud project with Calendar API and Calendar MCP API enabled; OAuth 2.0; Developer Preview | `official` `calendar` `planning` |
 | Neither | [Official source repository](https://github.com/stonianua/neither-mcp) (`npx -y @neitherai/mcp-server`, stdio; Node 20+) | Selected project notes and documents for Cursor and Claude Desktop; retrieve related context with source evidence | Neither workspace API key (`NEITHER_API_KEY`) | `official` `knowledge` `memory` `stdio` |
 | Notion | [Connection guide](https://developers.notion.com/guides/mcp/get-started-with-mcp) (`https://mcp.notion.com/mcp`) | Workspace search, pages, and content management | Notion account (OAuth) | `official` `knowledge-base` `documents` |
