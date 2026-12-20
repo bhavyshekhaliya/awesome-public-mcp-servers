@@ -165,6 +165,7 @@ connecting.
 | Process Street | [MCP server guide](https://www.process.st/help/docs/mcp-server/) (`https://mcp.process.st/`, Streamable HTTP) | Workflows, workflow runs, tasks, users, data sets, reports, and operational records | Process Street account with interactive authorization, or API key as a bearer token; SAML SSO organizations are not currently supported | `official` `workflow-automation` `operations` |
 | Salesforce Hosted MCP | [Hosted MCP server documentation](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.html) (`https://api.salesforce.com/platform/mcp/v1/platform/sobject-all`) | Salesforce object CRUD, queries, search, Data 360, Tableau, and configurable Apex/Flow tools across hosted servers | Salesforce OAuth 2.0 with PKCE; an org admin must enable the server; URLs vary by org and server | `official` `crm` `enterprise` |
 | ServiceNow | [MCP server documentation](https://www.servicenow.com/docs/r/intelligent-experiences/create-mcp-server.html) (`https://<instance>.service-now.com/sncapps/mcp-server/mcp/<server-name>`) | Configurable tools for IT, HR, and business workflows exposed from a ServiceNow instance | ServiceNow subscription/entitlement, admin-created server, and OAuth inbound integration | `official` `itsm` `automation` |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | Productivity |
 
 ### Media and Content
 
