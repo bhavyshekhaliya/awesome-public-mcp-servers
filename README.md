@@ -197,6 +197,7 @@ connecting.
 | Tale | [MCP connection guide](https://docs.tale.dev/develop/mcp-endpoint) (self-hosted deployment’s `/api/v1/mcp`; HTTP POST JSON-RPC, plain JSON) | Read organization knowledge with `get_knowledge`; automation tools can change state and require appropriate roles/approvals | Own Tale deployment and organization API key (Bearer) plus `X-Organization-Slug`; MIT Community software is free, infrastructure/model costs separate | `official` `knowledge` `automation` `self-hosted` |
 | Tavily | [MCP server documentation](https://docs.tavily.com/documentation/mcp) (`https://mcp.tavily.com/mcp`, Streamable HTTP) | Real-time web search, web-page extraction, and site mapping | Tavily OAuth or API key | `official` `web-search` `extraction` |
 | US Code MCP | [Developer docs](https://uscode.ecfr.io/developers) (`https://uscode.ecfr.io/mcp`, Streamable HTTP) | Read-only statute search (`search_uscode`), section retrieval (`get_section`), and title browsing (`list_titles`) with paginated text, citations linked to uscode.ecfr.io, and published OLRC release metadata. Independent OLRC corpus mirror, not a government service. | None | `legal` `statutes` `us-code` `citations` |
+| whichprogram | [Setup and terms](https://www.whichprogram.com/mcp/help) (`https://www.whichprogram.com/mcp`, Streamable HTTP) | Search affiliate programs by country or network and compare commissions, cookie windows and payout terms. Free, read-only, rate limited. | None | `official` `search` `marketing` |
 
 ### Browser and Automation
 
