@@ -136,6 +136,7 @@ connecting.
 | Google Drive | [Google Workspace MCP server documentation](https://developers.google.com/workspace/guides/configure-mcp-servers?hl=en) (`https://drivemcp.googleapis.com/mcp/v1`, HTTP) | Search, read, create, copy, and download files; inspect metadata and permissions | Google Cloud project with Drive API and Drive MCP API enabled; OAuth 2.0; Developer Preview | `official` `files` `workspace` |
 | Google Sheets | [Google Workspace MCP server documentation](https://developers.google.com/workspace/guides/configure-mcp-servers?hl=en) (`https://sheetsmcp.googleapis.com/mcp/v1`, HTTP) | Read and update spreadsheet values, formulas, dimensions, and workbook structure | Google Cloud project with Sheets API and Sheets MCP API enabled; OAuth 2.0; Developer Preview | `official` `spreadsheets` `office` |
 | Google Slides | [Google Workspace MCP server documentation](https://developers.google.com/workspace/guides/configure-mcp-servers?hl=en) (`https://slidesmcp.googleapis.com/mcp/v1`, HTTP) | Read and update presentation content and layout | Google Cloud project with Slides API and Slides MCP API enabled; OAuth 2.0; Developer Preview | `official` `presentations` `office` |
+| Link in Seconds | [Connection guide](https://linkinseconds.com/docs/mcp) (`https://linkinseconds.com/api/mcp`, Streamable HTTP) | Publish files or albums and read link-view analytics | Link in Seconds account; OAuth or API key; free and paid plans | `official` `files` |
 
 ### Design and Creative
 
